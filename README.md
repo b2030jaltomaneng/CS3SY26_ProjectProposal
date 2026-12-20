@@ -29,8 +29,8 @@ The target users are cashiers in small business booths, mainly temporary ones (e
 
 Describe the long term outcomes of your project followed by a couple of objectives to meet the goals stated in this paragraph
 
-- Objective 1: Apply inheritance by extending Customer and Cashier classes from a single Person class.
-- Objective 2: Automate basic math in the checkout, accounting for item quantities, service fees, discounts, and total cost.
-- Objective 3: Output a receipt and save the transaction record under the customer and in a spreadsheet-compatible file (e.g. CSV, Google Sheets)
+- Objective 1: Log / record transactions, each with their items, quantities, and total price
+- Objective 2: Compute total revenue and compare to actual counted revenue, and calculate profits after deduction of fees and costs
+- Objective 3: Provide a simple, intuitive interface for event organisers and booth managers
 
 [Click here for Rubrics and Sample projects](https://docs.google.com/document/d/1xKd1CqK6DcNWS2_oJPBNtY5n3I3Hqiw8FY3W295Iqfk/edit?usp=sharing)
